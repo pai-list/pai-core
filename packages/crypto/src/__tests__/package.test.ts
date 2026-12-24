@@ -83,8 +83,8 @@ describe("@axiomid/crypto package.json", () => {
     expect(pkg.keywords).toContain("ed25519");
   });
 
-  it("requires Node >= 20 and declares MIT license", () => {
-    expect(pkg.engines.node).toBe(">=20.0.0");
+  it("requires Node >= 22 and declares MIT license", () => {
+    expect(pkg.engines.node).toBe(">=22.0.0");
     expect(pkg.license).toBe("MIT");
   });
 
